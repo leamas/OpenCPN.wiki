@@ -7,10 +7,11 @@ Opencpn has a large set of plugins available. Most users need to have one or mor
 
 Here we have:
 
-  - [UI Overview](https://github.com/leamas/OpenCPN/wiki/UI-overview)
-  - [USe Cases and Workflows](https://github.com/leamas/OpenCPN/wiki/Use-Cases-and-Workflows)
+  
+  - [Use Cases and Workflows](https://github.com/leamas/OpenCPN/wiki/Use-Cases-and-Workflows)
      + End user
      + Plugin developer
+  - [UI Overview](https://github.com/leamas/OpenCPN/wiki/UI-overview)
   - Program design. [DESIGN]
   - Terminology and paths. [TERMINOLOGY]
   - The catalog.   [CATALOG]
