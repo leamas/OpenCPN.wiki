@@ -1,0 +1,1 @@
+opencpn plugins installer [WIP]
