@@ -9,11 +9,11 @@ The general contract is that a plugin is made up of four kinds of files:
   - Translations
 
 The tarball is the output from *make install* where these files are located
-in the [System Install Dir](Terminology.md#system-install-path). In other words,
+in the [System Install Dir](Terminology#system-install-path). In other words,
 the plugin should work as expected if the tarball is extracted on the system.
 
 The plugin installer works by translating these typically read-only paths to
-the rw [User Install path](Terminology.md#user-install-path). For example, on
+the rw [User Install path](Terminology#user-install-path). For example, on
 linux:
 
     /usr/share/opencpn   =>  ~/.local/share/opencpn
