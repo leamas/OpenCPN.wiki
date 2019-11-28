@@ -1,6 +1,6 @@
 <dl>
   <dt>System install path</dt>
-  <dd> The typically read-only path used when installing plugins using legacy packages. Examples includes `/usr` on linux, <code>C:\Program Files (x86)</code> on windows and <code>/Applications</code> on macos. 
+  <dd> The typically read-only path used when installing plugins using legacy packages. Examples includes <ocde>/usr</code> on linux, <code>C:\Program Files (x86)</code> on windows and <code>/Applications</code> on macos. 
   </dd>
   
   <dt>User install path</dt>
