@@ -10,7 +10,7 @@ Here we have:
   
   - Use Cases and Workflows
      + [End user stories](https://github.com/leamas/OpenCPN/wiki/Use-Cases-and-Workflows)
-     + Plugin developer
+     + [Plugin developer](https://github.com/leamas/OpenCPN/wiki/Plugin-developer-use-case)
   - [UI Overview](https://github.com/leamas/OpenCPN/wiki/UI-overview)
   - [Program design](https://github.com/leamas/OpenCPN/wiki/Program-design)
   - [Terminology](https://github.com/leamas/OpenCPN/wiki/Terminology)
