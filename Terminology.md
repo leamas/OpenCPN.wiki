@@ -22,7 +22,7 @@
                 <td> C:\ProgramData\opencpn/</td>
              </tr>
              <tr>  
-                <td> Macos < </td>
+                <td> Macos </td>
                 <td> *~/Library/Preferences/opencpn </td>
              </tr>
           </table>
