@@ -15,7 +15,7 @@ Here we have:
   - [Program design](https://github.com/leamas/OpenCPN/wiki/Program-design)
   - [Terminology](https://github.com/leamas/OpenCPN/wiki/Terminology)
   - [The catalog](https://github.com/leamas/OpenCPN/wiki/Catalog)
-  - Core parts in opencpn.  [CORE]
-  - The plugins project.  [PLUGINS]
-  - Plugin adaptation. [ADAPTATION]
+  - [Core parts in opencpn](https://github.com/leamas/OpenCPN/wiki/Core)
+  - [The plugins project](https://github.com/leamas/OpenCPN/wiki/Plugins)
+  - [Plugin adaptation](https://github.com/leamas/OpenCPN/wiki/Plugin-adaptation)
     
