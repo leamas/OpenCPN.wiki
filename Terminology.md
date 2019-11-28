@@ -9,15 +9,15 @@
   <dd> The user-writable directory for configuration files for example ocpn-plugins.xml:
           <table>
              <tr>  
-                <td> debian < </td>
+                <td> debian </td>
                 <td> ~/.opencpn </td>
              </tr>
              <tr>  
-                <td> flatpak < </td>
+                <td> flatpak </td>
                 <td> ~/.opencpn </td>
              </tr>
              <tr>  
-                <td> Windows < </td>
+                <td> Windows </td>
                 <td> C:\ProgramData\opencpn/</td>
              </tr>
              <tr>  
