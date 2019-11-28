@@ -4,6 +4,6 @@
   </dd>
   
   <dt id=user-install-path>User install path</dt>
-  <dd> The r/w path used to install plugins. Examples includes <code>~/.local</code> on linux, <code>~/Library/Applications</code> on macos and TBD on windows </dd>
+  <dd> The r/w path used to install plugins. Examples includes <code>~/.local</code> on linux, <code>~/Library/Applications</code> on macos and <code>%LOCALAPPDATA%</code> or <code>%HOME%\Appdata\Local</code> on windows </dd>
 
 </dl>
