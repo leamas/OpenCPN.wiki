@@ -9,7 +9,7 @@ User starts opencpn  and invokes a command which displays all available plugin d
 
 User selects to uninstall plugin which is completely removed from the system. 
 
-### Installing, upgradiong or downgrading plugin
+### Installing, upgrading or downgrading plugin
 
 User selects  a plugin from list of available downloads. The plugin is then downloaded and installed, eventually being available to user.  
 
