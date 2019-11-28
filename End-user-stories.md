@@ -7,18 +7,21 @@ User starts opencpn  and invokes a command which displays all available plugin d
 
 ### Uninstalling plugin
 
-User selects to uninstall plugin which is completely removed from the system. Attempts to uninstall plugins which have been installed as old-style packages are blocked so that user not tries to change read-only data.
+User selects to uninstall plugin which is completely removed from the system. 
 
 ### Installing plugin
 
-User selects to install a plugin from list of available downloads. The plugin is then downloaded and installed, eventually being available to user. Attempts to install plugins which already have been installed as old-style packages are blocked so that no attempts to overwrite read-only data is done.
+User selects to install a plugin from list of available downloads. The plugin is then downloaded and installed, eventually being available to user. 
+
+### Installing/uninstalling legacy, packaged plugins
+Attempts to change such plugins should be blocked so that user does not tries to change read-only data.
 
 ### Plugin upgrade/downgrade
 Works like install after first removing the existing plugin.
 
 ### Simple catalog update.
 
-User selects to upgrade the catalog. The latest catalog is downloaded from the actual catalog url and used to lisyt available plugins.
+User selects to upgrade the catalog. The latest catalog is downloaded from the actual url and used to list available plugins.
 
 ### Catalog Channel Update
 
