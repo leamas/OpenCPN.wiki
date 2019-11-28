@@ -12,7 +12,7 @@ Here we have:
      + End user
      + Plugin developer
   - [UI Overview](https://github.com/leamas/OpenCPN/wiki/UI-overview)
-  - Program design. [DESIGN]
+  - [Program design](https://github.com/leamas/OpenCPN/wiki/Program-design)
   - Terminology and paths. [TERMINOLOGY]
   - The catalog.   [CATALOG]
   - Core parts in opencpn.  [CORE]
