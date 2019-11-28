@@ -11,4 +11,4 @@ The *Advanced Catalog* update button displays a new dialog where the channel for
 
 Expanding the *Advanced* part display settings for an arbitrary custom url which provides catalogs:
  
-![Catalog custom url](Pictures/catalog-mgr-1.png)
+![Catalog custom url](Pictures/catalog-advanced.png)
