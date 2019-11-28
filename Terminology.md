@@ -5,7 +5,8 @@
   
   <dt id=user-install-path>User install path</dt>
   <dd> The r/w path used to install plugins. Examples includes <code>~/.local</code> on linux, <code>~/Library/Applications</code> on macos and <code>%LOCALAPPDATA%</code> or <code>%HOME%\Appdata\Local</code> on windows </dd>
-  
+/ProgramData/opencpn/
+  <dt> User config path </dt>
   <dd> The user-writable directory for configuration files for example ocpn-plugins.xml:
           <table>
              <tr>  
