@@ -9,15 +9,12 @@ User starts opencpn  and invokes a command which displays all available plugin d
 
 User selects to uninstall plugin which is completely removed from the system. 
 
-### Installing plugin
+### Installing, upgradiong or downgrading plugin
 
-User selects to install a plugin from list of available downloads. The plugin is then downloaded and installed, eventually being available to user. 
+User selects  a plugin from list of available downloads. The plugin is then downloaded and installed, eventually being available to user.  
 
 ### Installing/uninstalling legacy, packaged plugins
 Attempts to change such plugins should be blocked so that user does not tries to change read-only data.
-
-### Plugin upgrade/downgrade
-Works like install after first removing the existing plugin.
 
 ### Simple catalog update.
 
