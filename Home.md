@@ -13,8 +13,8 @@ Here we have:
      + Plugin developer
   - [UI Overview](https://github.com/leamas/OpenCPN/wiki/UI-overview)
   - [Program design](https://github.com/leamas/OpenCPN/wiki/Program-design)
-  - Terminology and paths. [TERMINOLOGY]
-  - The catalog.   [CATALOG]
+  - [Terminology] (https://github.com/leamas/OpenCPN/wiki/Terminology)
+  - [The catalog] (https://github.com/leamas/OpenCPN/wiki/Catalog)
   - Core parts in opencpn.  [CORE]
   - The plugins project.  [PLUGINS]
   - Plugin adaptation. [ADAPTATION]
