@@ -8,26 +8,47 @@
 
   <dt> User config path </dt>
   <dd> The user-writable directory for configuration files for example ocpn-plugins.xml:
-          <table>
-             <tr>  
-                <td> debian </td>
-                <td> ~/.opencpn </td>
-             </tr>
-             <tr>  
-                <td> flatpak </td>
-                <td> ~/.opencpn </td>
-             </tr>
-             <tr>  
-                <td> Windows </td>
-                <td> C:\ProgramData\opencpn/</td>
-             </tr>
-             <tr>  
-                <td> Macos </td>
-                <td> *~/Library/Preferences/opencpn </td>
-             </tr>
-          </table>
+  <br/>
+  <table>
+   <tr>  
+      <td> debian </td>
+      <td> ~/.opencpn </td>
+   </tr>
+   <tr>  
+      <td> flatpak </td>
+      <td> ~/.opencpn </td>
+   </tr>
+   <tr>  
+      <td> Windows </td>
+      <td> C:\ProgramData\opencpn/</td>
+   </tr>
+   <tr>  
+      <td> Macos </td>
+      <td> *~/Library/Preferences/opencpn </td>
+   </tr>
+  </table>
   </dd>
   <dt> System config path</dt>
-  <dd> TBD  </dd>
-
+  <dd> The readonly directory for configuration files for example ocpn-plugins.xml:
+  <br/>
+  <table>
+    <tr>  
+       <td> debian </td>
+       <td> /usr/share/opencpn </td>
+    </tr>
+    <tr>  
+       <td> flatpak </td>
+       <td> /app/share/opencpn </td>
+    </tr>
+    <tr>  
+       <td> Windows </td>
+       <td> C:\Program Files (x86)\OpenCPN </td>
+    </tr>
+    <tr>  
+       <td> Macos </td>
+       <td> ~/Desktop/OpenCPN.app/Contents/SharedSupport </td>
+    </tr>
+  </table>
+  </dd>
+ 
 </dl>
