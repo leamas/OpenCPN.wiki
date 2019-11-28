@@ -28,6 +28,17 @@ list of available plugins presented to user. When user selects a plugin,
 the catalog provides info so the plugin can be downloaded. See [Catalog](Catalog)
 and [Tarballs](Tarballs)
 
+Installations
+-------------
+Plugins are installed in the [user directory](terminology#user-install-path). 
+
+After installation, a list of installed files is left in the 
+[user configuration directory](Terminology#user-config-path), in the sub directory
+`plugins/install_data`. This list is used when uninstalling. If the list does not 
+exist the installer assumes the plugin has been installed using other means and will
+not change it in any way.
+
+
 
 Main modules affected
 ---------------------
