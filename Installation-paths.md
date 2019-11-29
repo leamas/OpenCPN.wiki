@@ -1,0 +1,82 @@
+General
+-------
+
+Plugins are made up of four parts: 
+
+  - Dynamic libraries
+  - Data files
+  - Translations
+  - Helper binaries.
+
+The only mandatory part is the plugin dynamic library, many plugins is basically
+just this file + some translations.
+
+MacOS
+------
+
+    flatpak/
+    ├── db
+    └── repo
+        ├── config
+        ├── extensions
+        ├── objects
+        ├── refs
+        │   ├── heads
+        │   ├── mirrors
+        │   └── remotes
+        ├── state
+        └── tmp
+             └── cache
+
+
+Windows
+
+    flatpak/
+    ├── db
+    └── repo
+        ├── config
+        ├── extensions
+        ├── objects
+        ├── refs
+        │   ├── heads
+        │   ├── mirrors
+        │   └── remotes
+        ├── state
+        └── tmp
+             └── cache
+
+Linux
+-----
+
+    ~/.local/
+         ├── lib
+         │    └── opencpn
+         │            └── LIBRARIES
+         ├── share
+         │     ├─── opencpn
+         │     │       └── <plugin>
+         │     │              └── DATA FILES
+         │     └── locale
+         |           └── *
+         |               └── LC_MESSAGES
+         |                     └── opencpn-<plugin>.mo
+         └── bin
+              └── BINARY HELPERS
+
+
+flatpak
+-------
+
+    flatpak/  
+    ├── db
+    └── repo
+        ├── config
+        ├── extensions
+        ├── objects
+        ├── refs
+        │   ├── heads
+        │   ├── mirrors
+        │   └── remotes
+        ├── state
+             └── tmp
+        └── cache
