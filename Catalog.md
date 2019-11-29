@@ -50,7 +50,7 @@ plugin.
 
 **source** and **author** are reserved for future use.
 
-**tarball-url** is the url from which the plugin code could be downloaded. 
+**tarball-url** is the url from which the plugin tarball could be downloaded. 
 
 **summary**, **info-url**, **description** are presented in the GUI when 
 listing plugins. Summary is a short (< 72 chars) line describing the plugin. 
