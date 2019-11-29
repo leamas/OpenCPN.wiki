@@ -43,7 +43,7 @@ compared to an already installed version.
 version (normally "1").
 
 **target** and **target-version** defines the platform (operating system 
-+ version) the plugin is built for.
+and version) the plugin is built for.
 
 **api-version** defines the lowest OpenCPN plugin API version required by this 
 plugin.
