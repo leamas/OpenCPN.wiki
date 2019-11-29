@@ -28,7 +28,7 @@ This list is supposed to be exhaustive -- many plugins are simple enough.
 
 There are two examples on the this process
 
-    - [oesenc_pi](https://github.com/leamas/oesenc_pi/). This is as complicated
-      as it gets with binary helpers, extra libs and data.
-    - [radar_pi](https://github.com/leamas/radar_pi/) is simpler example, but
-      still complex enough to cover most plugin cases.
+  - [oesenc_pi](https://github.com/leamas/oesenc_pi/). This is as complicated
+    as it gets with binary helpers, extra libs and data.
+  - [radar_pi](https://github.com/leamas/radar_pi/) is simpler example, but
+    still complex enough to cover most plugin cases.
