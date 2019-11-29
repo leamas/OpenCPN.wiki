@@ -1,1 +1,55 @@
-TBD
+General
+-------
+
+The catalog is an XML file describing all plugins available to be downloaded. At the time of writing there is no formal DTD defining the format.
+
+The basic structure is
+
+    <plugins>
+      <version>0.0.2</version>
+      <date>2019-11-15 14:21:46</date>
+      <plugin version="1">
+      ...
+      </plugin>
+      <plugin version="1">
+      ...
+      </plugin>
+    </plugins>
+
+Here we have:
+  - The version, a semantic version as of http://semver.org. The 
+    version level is independent of opencpn's.
+  - Date is a free-format string.
+  - Each `<plugin>` represents a tarball to download; that is, a plugin
+    build for a specific platform.
+  
+The file is typically large, several thousand lines, and requires tooling 
+to be maintained. To provide these tools is one of the purposes of the 
+[plugins project](https://github.com/opencpn/plugins).
+
+
+Plugin sections
+---------------
+
+Each `<plugin>' section defines some attributes for the actual tarball:
+
+**name** must match the name as returned by the plugin's GetCommonName() 
+function, typically without any _pi suffix.
+
+**version** is what defines the download as an update or downgrade when 
+compared to an already installed version.
+
+**release** is intended for downstream packaging, an extra digit in the
+version (normally "1").
+
+**target** and **target-version** defines the platform (operating system 
++ version) the plugin is built for.
+
+**api-version** defines the lowest OpenCPN plugin API version required by this 
+plugin.
+
+**source** and **author** are reserved for future use.
+
+**tarball-url** is the url from which the plugin code could be downloaded. 
+**summary**, **info-url**, **description** are presented in the GUI when 
+listing plugins.
