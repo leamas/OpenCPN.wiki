@@ -67,16 +67,18 @@ Linux
 flatpak
 -------
 
-    flatpak/  
-    ├── db
-    └── repo
-        ├── config
-        ├── extensions
-        ├── objects
-        ├── refs
-        │   ├── heads
-        │   ├── mirrors
-        │   └── remotes
-        ├── state
-             └── tmp
-        └── cache
+
+    ~/.var/app/org.opencpn.OpenCPN/
+         ├── lib
+         │    └── opencpn
+         │            └── LIBRARIES
+         ├── data
+         │     ├─── opencpn
+         │     │       └── <plugin>
+         │     │              └── DATA FILES
+         │     └── locale
+         |           └── *
+         |               └── LC_MESSAGES
+         |                     └── opencpn-<plugin>.mo
+         └── bin
+              └── BINARY HELPERS
