@@ -14,36 +14,24 @@ just this file + some translations.
 MacOS
 ------
 
-    flatpak/
-    ├── db
-    └── repo
-        ├── config
-        ├── extensions
-        ├── objects
-        ├── refs
-        │   ├── heads
-        │   ├── mirrors
-        │   └── remotes
-        ├── state
-        └── tmp
-             └── cache
-
+    ~/Library/Application Support/OpenCPN/
+           └── Contents
+                    ├── PlugIns
+                    │      └──  LIBRARIES, BINARY HELPERS
+                    └── plugins
+                            └── <plugin>
+                                    └── DATA
+     
 
 Windows
+-------
 
-    flatpak/
-    ├── db
-    └── repo
-        ├── config
-        ├── extensions
-        ├── objects
-        ├── refs
-        │   ├── heads
-        │   ├── mirrors
-        │   └── remotes
-        ├── state
-        └── tmp
-             └── cache
+    \ProgramData
+         └── opencpn 
+                ├─── plugins
+                │       └── LIBRARIES, BINARY HELPERS
+                └── <plugin>
+                        └── DATA FILES
 
 Linux
 -----
@@ -62,7 +50,6 @@ Linux
          |                     └── opencpn-<plugin>.mo
          └── bin
               └── BINARY HELPERS
-
 
 flatpak
 -------
