@@ -33,7 +33,7 @@ Plugin sections
 
 Each `<plugin>` section defines some attributes for the actual tarball:
 
-**name** must match the name as returned by the plugin's GetCommonName() 
+**name** must match the name as returned by the plugin's `GetCommonName()` 
 function, typically without any _pi suffix.
 
 **version** is what defines the download as an update or downgrade when 
