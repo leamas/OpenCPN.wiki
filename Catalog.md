@@ -53,4 +53,6 @@ plugin.
 **tarball-url** is the url from which the plugin code could be downloaded. 
 
 **summary**, **info-url**, **description** are presented in the GUI when 
-listing plugins.
+listing plugins. Summary is a short (< 72 chars) line describing the plugin. 
+info-url is an url to plugin's website. Description is a larger, multi-line
+information presented in the UI on user request.
