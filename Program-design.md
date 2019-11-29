@@ -30,7 +30,7 @@ and [Tarballs](Tarballs)
 
 Installations
 -------------
-Plugins are installed in the [user directory](terminology#user-install-path). 
+Plugins are installed in the [installation paths](Installation-paths). 
 
 After installation, a list of installed files is left in the 
 [user configuration directory](Terminology#user-config-path), in the sub directory
