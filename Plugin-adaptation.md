@@ -33,3 +33,21 @@ There are two examples on the this process
     more info on the changes.
   - [radar_pi](https://github.com/leamas/radar_pi/) is simpler example, but
     still complex enough to cover most plugin cases.
+
+
+Testing a new or modified plugin
+--------------------------------
+
+The item to test is a tarball. In order to be testable, the tarball must available
+on an url and a new catalog containing metadata for the new tarball must be
+in place.
+
+The simplest way is to create (manually or using ci scripts) an xml file similar 
+to the sources in the [plugins project](https://github.com/opencpn/plugins). Then,
+use tooling and docs in the same project to create a complete ocpn-plugins.xml.
+
+The modified ocpn-plugins.xml (the catalog) should be installed in the
+[User data directory](Terminology#user-install-path) where it will override
+the possible system copy.
+
+
