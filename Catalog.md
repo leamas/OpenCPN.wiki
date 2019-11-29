@@ -28,10 +28,10 @@ to be maintained. To provide these tools is one of the purposes of the
 [plugins project](https://github.com/opencpn/plugins).
 
 
-Plugin sections
----------------
+Plugin tags
+-----------
 
-Each `<plugin>` section defines some attributes for the actual tarball:
+Each `<plugin>` section defines some tags for the actual tarball:
 
 **name** must match the name as returned by the plugin's `GetCommonName()` 
 function, typically without any _pi suffix.
