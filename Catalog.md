@@ -31,7 +31,7 @@ to be maintained. To provide these tools is one of the purposes of the
 Plugin sections
 ---------------
 
-Each `<plugin>' section defines some attributes for the actual tarball:
+Each `<plugin>` section defines some attributes for the actual tarball:
 
 **name** must match the name as returned by the plugin's GetCommonName() 
 function, typically without any _pi suffix.
