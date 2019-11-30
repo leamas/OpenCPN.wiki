@@ -10,7 +10,8 @@ changes includes some general updates & cleanup:
     own data directory even if relocated to a new location.
   - Ensure that LD_LIBRARY_PATH is not overwritten by plugin if it's already set.
   - Use the new find_in_path() function to locate binary helpers as a 
-    fallback if hardcoded paths does not work.
+    fallback if hardcoded paths does not work (for plugins which uses 
+    helpers, most don't).
   - Ensure that plugin does not link to libraries outside the git tree, in
     particular the msvc opencpn.lib import library.
   - Ensure that plugin is installed in sane paths, in particular on Mac.
@@ -50,6 +51,6 @@ The simplest way is to first fetch the latest version of ocpn-plugins.xml:
 Then, in the ocpn-plugins.xml copy-paste a new `<plugin version="1">...</plugin>
 an existing one as template. Modify the different tags to match the plugin to 
 be tested and then copy it to the [user config directory](Terminology#User-config-path)
-where it will overridethe possible system copy.
+where it will override the possible system copy.
 
 
