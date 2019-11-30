@@ -49,7 +49,7 @@ The simplest way is to first fetch the latest version of ocpn-plugins.xml:
      $ cp plugins/ocpn-plugins.xml .
   
 Then, in the ocpn-plugins.xml copy-paste a new `<plugin version="1">`...`</plugin>`
-an existing one as template. Modify the different tags to match the plugin to 
+section using an existing one as template. Modify the different tags to match the plugin to 
 be tested and then copy it to the [user config directory](Terminology#User-config-path)
 where it will override the possible system copy.
 
