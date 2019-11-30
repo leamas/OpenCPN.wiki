@@ -9,12 +9,13 @@ Here we have:
 
   
   - Use Cases and Workflows
-     + [End user stories](https://github.com/leamas/OpenCPN/wiki/End-user-stories)
-     + [Plugin developer](https://github.com/leamas/OpenCPN/wiki/Plugin-developer-use-case)
-  - [UI Overview](https://github.com/leamas/OpenCPN/wiki/UI-overview)
-  - [Functional overview](https://github.com/leamas/OpenCPN/wiki/Program-design)
-  - [Tarballs](https://github.com/leamas/OpenCPN/wiki/Tarballs)
-  - [The catalog](https://github.com/leamas/OpenCPN/wiki/Catalog)
-  - [The plugin catalog project](https://github.com/leamas/OpenCPN/wiki/Plugins)
-  - [Plugin adaptation](https://github.com/leamas/OpenCPN/wiki/Plugin-adaptation)
-  - [Terminology](https://github.com/leamas/OpenCPN/wiki/Terminology)
+     + [End user stories](End-user-stories)
+     + [Plugin developer](Plugin-developer-use-case)
+  - [UI Overview](UI-overview)
+  - [Functional overview](Program-design)
+  - [Tarballs](Tarballs)
+  - [The catalog](Catalog)
+  - [The plugin catalog project](Plugins)
+  - [Plugin adaptation](Plugin-adaptation)
+  - [Terminology](Terminology)
+  - [References and links](References)
