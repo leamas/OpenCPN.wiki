@@ -44,10 +44,17 @@ in place.
 
 The simplest way is to create (manually or using ci scripts) an xml file similar 
 to the sources in the [plugins project](https://github.com/opencpn/plugins). Then,
-use tooling and docs in the same project to create a complete ocpn-plugins.xml.
+use tooling and docs in the same project to create a complete ocpn-plugins.xml:
+
+     $ git clone https://github.com/OpenCPN/plugins
+     $ cp plugins/ocpn-plugins.xml .
+  
+Now, in the ocpn-plugins.xml copy-paste a new `<plugin version="1">...</plugin>
+an existing one as template. Modify the different tags to match the plugin to 
+be tested and then copy it to the [user config directory](Terminology#User-config-path)
 
 The modified ocpn-plugins.xml (the catalog) should be installed in the
-[User data directory](Terminology#user-install-path) where it will override
+[User data directory](Terminology#user-config-path) where it will override
 the possible system copy.
 
 
