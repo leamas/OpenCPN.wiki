@@ -21,13 +21,22 @@ linux:
     /usr/lib/opencpn     =>  ~/.local/lib/opencpn
 
 The corresponding substitutions are made on other platforms. For this to
-work the tarball needs to have a specific layout like in examples below.
+work the tarball needs to have a specific layout like in examples below. The example
+plugins contains:
+
+  - A mandatory dynamic library oesenc (with platform dependent mutatiosn.)
+  - A helper binary oeserverd
+  - Data files: SymbolPatch5.xml and license.txt
+  - Translations 
+
+Here is just a few file(s) of each kind mentioned; there are mane more of the in the 
+actual plugin.
 
 
 Example macos layout
 --------------------
 
-    oesenc\_pi-1.2.0-2/OpenCPN.app
+    oesenc_pi-1.2.0-2/OpenCPN.app
         └── Contents
             ├── PlugIns
             │   ├── liboesenc_pi.dylib
@@ -47,7 +56,7 @@ Example macos layout
 
 Example flatpak layout
 ----------------------
-oesenc\_pi-flatpak-1.2.0/
+oesenc_pi-flatpak-1.2.0/
 
     ├── bin
     │   ├── ip
@@ -55,7 +64,7 @@ oesenc\_pi-flatpak-1.2.0/
     │   └── oeserverd.prog
     ├── lib
     │   └── opencpn
-    │       └── liboesenc\_pi.so
+    │       └── liboesenc_pi.so
     ├── manifest.json
     └── share
         ├── locale
@@ -75,7 +84,7 @@ oesenc\_pi-flatpak-1.2.0/
 Example Ubuntu layout
 ---------------------
 
-    oesenc\_pi-1.2.0-2\_ubuntu-16.04
+    oesenc_pi-1.2.0-2_ubuntu-16.04
         usr
         ├── bin
         │   └── oeserverd
@@ -102,16 +111,16 @@ Example Ubuntu layout
 Example windows layout
 ----------------------
 
-    oesenc\_pi-1.2.0-2\_msvc-10.0.14393
+    oesenc_pi-1.2.0-2_msvc-10.0.14393
     ├── plugins
-    │   ├── oesenc\_pi
+    │   ├── oesenc_pi
     │   │   ├── data
     │   │   │   ├── license.txt
     │   │   │   └── SymbolPatch5.xml
     │   │   ├── msvcp140.dll
     │   │   ├── oeserverd.exe
     │   │   └── vcruntime140.dll
-    │   └── oesenc\_pi.dll
+    │   └── oesenc_pi.dll
     └── share
         └── locale
             ├── ar_SA
