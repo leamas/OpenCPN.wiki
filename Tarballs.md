@@ -24,12 +24,12 @@ The corresponding substitutions are made on other platforms. For this to
 work the tarball needs to have a specific layout like in examples below. The example
 plugins contains:
 
-  - A mandatory dynamic library oesenc (with platform dependent mutatiosn.)
+  - A mandatory dynamic library oesenc (with platform dependent mutations.)
   - A helper binary oeserverd
   - Data files: SymbolPatch5.xml and license.txt
   - Translations 
 
-Here is just a few file(s) of each kind mentioned; there are mane more of the in the 
+Here is just a few file(s) of each kind mentioned; there are more of them in the 
 actual plugin.
 
 
