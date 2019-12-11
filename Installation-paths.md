@@ -26,7 +26,7 @@ MacOS
 Windows
 -------
 
-    \ProgramData
+    %LOCALAPPDATA%  (default: C:\Users\<user>\Appdata\Local)
          └── opencpn 
                 ├─── plugins
                 │       └── LIBRARIES, BINARY HELPERS
