@@ -19,7 +19,7 @@ The user-writable directory for configuration files for example ocpn-plugins.xml
 <tr>
 <tr>  
       <td> Windows </td>
-      <td> C:\ProgramData\opencpn/</td>
+      <td> C:\ProgramData\opencpn\</td>
 </tr>
 <tr>  
       <td> Macos </td>
