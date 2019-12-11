@@ -3,7 +3,7 @@ The typically read-only path used when installing plugins using legacy packages.
 
   
 ### User install path
-The r/w path used to install plugins. Examples includes `~/.local` on linux, `~/Library/Applications` on macos and `%LOCALAPPDATA%` or `%HOME%\Appdata\Local` on windows </dd>
+The r/w path used to install plugins. Examples includes `~/.local` on linux, `~/Library/Applications` on macos and `%LOCALAPPDATA%` or `%HOME%\Appdata\Local` on windows </dd>. See [Installation paths](Installation-paths):
 
 ### User config path
 The user-writable directory for configuration files for example ocpn-plugins.xml:
