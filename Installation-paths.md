@@ -60,7 +60,7 @@ flatpak
          │    └── opencpn
          │            └── LIBRARIES
          ├── data
-         │     ├─── opencpn
+         │     ├── opencpn
          │     │       └── <plugin>
          │     │              └── DATA FILES
          │     └── locale
