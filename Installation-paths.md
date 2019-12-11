@@ -15,12 +15,12 @@ MacOS
 ------
 
     ~/Library/Application Support/OpenCPN/
-           └── Contents
-                    ├── PlugIns
-                    │      └──  LIBRARIES, BINARY HELPERS
-                    └── plugins
-                            └── <plugin>
-                                    └── DATA
+          └── Contents
+                 ├── PlugIns
+                 │      └──  LIBRARIES, BINARY HELPERS
+                 └── plugins
+                        └── <plugin>
+                               └── DATA
      
 
 Windows
@@ -28,10 +28,10 @@ Windows
 
     %LOCALAPPDATA%  (default: C:\Users\<user>\Appdata\Local)
          └── opencpn 
-                ├─── plugins
-                │       └── LIBRARIES, BINARY HELPERS
-                └── <plugin>
-                        └── DATA FILES
+               ├─── plugins
+               │       └── LIBRARIES, BINARY HELPERS
+               └── <plugin>
+                       └── DATA FILES
 
 Linux
 -----
@@ -39,15 +39,15 @@ Linux
     ~/.local/
          ├── lib
          │    └── opencpn
-         │            └── LIBRARIES
+         │          └── LIBRARIES
          ├── share
-         │     ├─── opencpn
-         │     │       └── <plugin>
-         │     │              └── DATA FILES
-         │     └── locale
-         |           └── *
-         |               └── LC_MESSAGES
-         |                     └── opencpn-<plugin>.mo
+         │    ├── opencpn
+         │    │     └── <plugin>
+         │    │           └── DATA FILES
+         │    └── locale
+         |          └── *
+         |              └── LC_MESSAGES
+         |                   └── opencpn-<plugin>.mo
          └── bin
               └── BINARY HELPERS
 
@@ -58,14 +58,14 @@ flatpak
     ~/.var/app/org.opencpn.OpenCPN/
          ├── lib
          │    └── opencpn
-         │            └── LIBRARIES
+         │          └── LIBRARIES
          ├── data
-         │     ├── opencpn
-         │     │       └── <plugin>
-         │     │              └── DATA FILES
-         │     └── locale
-         |           └── *
-         |               └── LC_MESSAGES
-         |                     └── opencpn-<plugin>.mo
+         │    ├── opencpn
+         │    │     └── <plugin>
+         │    │            └── DATA FILES
+         │    └── locale
+         |          └── *
+         |              └── LC_MESSAGES
+         |                    └── opencpn-<plugin>.mo
          └── bin
               └── BINARY HELPERS
