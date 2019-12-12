@@ -28,10 +28,16 @@ Windows
 
     %LOCALAPPDATA%  (default: C:\Users\<user>\Appdata\Local)
          └── opencpn 
-               ├─── plugins
-               │       └── LIBRARIES, BINARY HELPERS
-               └── <plugin>
-                       └── DATA FILES
+               ├── plugins
+               │     └── LIBRARIES, BINARY HELPERS
+               ├── <plugin>
+               │     └── DATA FILES
+               └── share
+                     └── locale
+                           └──  *   (en_US, sv_SE, etc.)
+                                └── LC_MESSAGES
+                                      └── opencpn-<plugin>.mo
+
 
 Linux
 -----
@@ -45,7 +51,7 @@ Linux
          │    │     └── <plugin>
          │    │           └── DATA FILES
          │    └── locale
-         |          └── *
+         |          └── *  (en_US, sv_SE, etc.)
          |              └── LC_MESSAGES
          |                   └── opencpn-<plugin>.mo
          └── bin
