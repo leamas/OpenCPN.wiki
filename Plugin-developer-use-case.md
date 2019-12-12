@@ -5,6 +5,7 @@ The plugin developer interacts with opencpn via
   - XML metadata which provides means for opencpn to locate and download the tarball.
 
 The basic workflow for a new plugin is
+  - Clean-up and update the sources. See [Plugin Adaptation](Plugin-adaptation)
   - Modify the plugin sources so it produces a usable tarball
   - Upload the tarball so it's available on an url.
   - Create a new plugin catalog which contains metadata for the new plugin.
