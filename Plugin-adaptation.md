@@ -8,7 +8,8 @@ changes includes some general updates & cleanup:
   - Using the new function GetPluginDatadir instead of previous 
     GetpSharedDataLocation(). This is so that the plugin can find it's 
     own data directory even if relocated to a new location.
-  - Ensure that LD_LIBRARY_PATH is not overwritten by plugin if it's already set.
+  - Ensure that LD_LIBRARY_PATH is not overwritten by plugin if it's already
+    set (for plugins which uses it, most don't)
   - Use the new find_in_path() function to locate binary helpers as a 
     fallback if hardcoded paths does not work (for plugins which uses 
     helpers, most don't).
