@@ -85,7 +85,7 @@ Example Ubuntu layout
 ---------------------
 
     oesenc_pi-1.2.0-2_ubuntu-16.04
-        usr
+        │ 
         ├── bin
         │   └── oeserverd
         ├── lib
