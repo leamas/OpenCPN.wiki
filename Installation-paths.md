@@ -29,11 +29,11 @@ Windows
     %LOCALAPPDATA%  (default: C:\Users\<user>\Appdata\Local)
          └── opencpn 
                ├── plugins
-               │     └── LIBRARIES, BINARY HELPERS
-               ├── <plugin>
-               │     └── DATA FILES
+               │    ├── LIBRARIES, BINARY HELPERS
+               │    └── <plugin> 
+               │            └── DATA FILES 
                └── share
-                     └── locale
+                    └── locale
                            └──  *   (en_US, sv_SE, etc.)
                                 └── LC_MESSAGES
                                       └── opencpn-<plugin>.mo
