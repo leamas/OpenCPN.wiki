@@ -2,12 +2,12 @@
 
 It is possible to use cmake to install directly from the build directory to the locations used by the installer. The indended workflow is
 
-  - cmake [options]
-  - make
-  - make DESTDIR=[platform dir]
-  - Start opencpn and debug, plugin is installed
-  - exit opencpn
-  - make DESTDIR=[platform dir] uninstall
+    $ cmake [options]
+    $ make
+    $ make DESTDIR=[platform dir] install
+    - Start opencpn and debug, plugin is installed
+    - Exit opencpn
+    $ make DESTDIR=[platform dir] uninstall
 
 This workflow has been explored on linux. It offers a much simplified way of debugging compared to the build, package, upload and download mechanics.
 
