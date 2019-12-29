@@ -12,8 +12,8 @@ It is possible to use cmake to install directly from the build directory to the 
 This workflow has been explored on linux. It offers a much simplified way of debugging compared to the build, package, upload and download mechanics.
 
 ## Add uninstall support
-In order to make experiments with local installations a working `make uninstall` is required
-First add a file cmake/uninstall.cmake like:
+In order to make experiments with local installations a working `make uninstall` is required.
+First add a file `cmake/uninstall.cmake` like:
 ```
 #  https://gitlab.kitware.com/cmake/community/wikis/FAQ#can-i-do-make-uninstall-with-cmake
 
@@ -64,12 +64,12 @@ plugins. A typical invocation is
     `cmake -DCMAKE_INSTALL_PREFIX="/"  ..`
 
 To test before actual use run *make DESTDIR=$PWD/install install*  which will build and install 
-into the directory `install/`. There must be no `install/usr` directory; normally it should be
+into the directory `install/`. There must be no `install/usr` directory; normally there should be
 `install/share` and `install/lib`.
 
 #### Installation
- After a successful build the plugin can be installed using
+After a successful build the plugin can be installed using:
 
     make DESTDIR=$HOME/.local install
 
-After restarting opencpn the plugin should be available. Uninstall using ```make DESTDIR=$HOME/.local uninstall```.
+After restarting opencpn the plugin should be available. Uninstall using *make DESTDIR=$HOME/.local uninstall*.
