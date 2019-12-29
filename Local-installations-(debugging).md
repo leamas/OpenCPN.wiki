@@ -63,8 +63,8 @@ plugins. A typical invocation is
 
     `cmake -DCMAKE_INSTALL_PREFIX="/"  ..`
 
-To test before actual use run `make DESTDIR=$PWD/install install` which will build and install 
-into the directory install/. There must by no install/usr directory; normally it should be
+To test before actual use run *make DESTDIR=$PWD/install install*  which will build and install 
+into the directory `install/`. There must be no `install/usr` directory; normally it should be
 `install/share` and `install/lib`.
 
 #### Installation
