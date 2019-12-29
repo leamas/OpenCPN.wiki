@@ -59,7 +59,9 @@ endif()
  
 ####  Configuration (cmake)
 cmake needs options for CMAKE_INSTALL_PREFIX  when building. How this is handled differs between 
-plugins. A typical invocation is `cmake -DCMAKE_INSTALL_PREFIX="/"  ..`
+plugins. A typical invocation is 
+
+    `cmake -DCMAKE_INSTALL_PREFIX="/"  ..`
 
 To test before actual use run `make DESTDIR=$PWD/install install` which will build and install 
 into the directory install/. There must by no install/usr directory; normally it should be
