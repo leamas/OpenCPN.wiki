@@ -1,6 +1,6 @@
 ## General
 
-It is possible to use cmake to install directly from the build directory to the locations used by the installer. The indended workflow is
+It is possible to use cmake to install directly from the build directory to the locations used by the installer. The intended workflow is
 
     $ cmake [options]
     $ make
