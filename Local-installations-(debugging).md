@@ -1,6 +1,6 @@
 ## General
 
-It is possible to use cmake to install directly from the build directory to the locations used by the installer. The intended workflow is
+It is sometimes possible to use cmake to install plugins directly from the build directory to the locations used by the installer. The intended workflow is
 
     $ cmake [options]
     $ make
