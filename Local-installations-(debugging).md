@@ -41,7 +41,7 @@ foreach (file ${files})
 endforeach(file)
 ```
 
-Then add the following snippet to the end to CMakeLists.txt
+Then add the following snippet to the end of CMakeLists.txt
 ```
 # uninstall target
 if(NOT TARGET uninstall)
@@ -72,4 +72,6 @@ After a successful build the plugin can be installed using:
 
     make DESTDIR=$HOME/.local install
 
-After restarting opencpn the plugin should be available. Uninstall using *make DESTDIR=$HOME/.local uninstall*.
+After restarting opencpn the plugin should be available. Uninstall using: 
+
+    make DESTDIR=$HOME/.local uninstall
