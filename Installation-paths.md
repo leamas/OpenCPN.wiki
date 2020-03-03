@@ -18,10 +18,13 @@ MacOS
           └── Contents
                  ├── PlugIns
                  │      └──  LIBRARIES, BINARY HELPERS
-                 └── plugins
-                        └── <plugin>
-                               └── DATA
-     
+                 ├── Shared Support
+                 │      └──plugins
+                 |             └── <plugin>
+                 |                    └── DATA
+                 └─- Resources
+                        └─── *.lproj   (en_US, da_DK, sv_SE, etc.)
+                           └───────── opencpn-oesenc_pi.mo  
 
 Windows
 -------
