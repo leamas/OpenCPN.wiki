@@ -139,4 +139,4 @@ The filename is formed like
  
     <plugin name>-<version>[-release]_<target os>-<target os version>.tar.gz
 
-for example `oesenc_pi-1.2.0-3_ubuntu-18.04`. The release part is optional and can be omitted.
+for example `oesenc_pi-1.2.0-3_ubuntu-18.04.tar.gz`. The release part is optional and can be omitted.
