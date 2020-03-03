@@ -24,7 +24,7 @@ MacOS
                  |                    └── DATA
                  └─- Resources
                         └─── *.lproj   (en_US, da_DK, sv_SE, etc.)
-                                  └───────── opencpn-oesenc_pi.mo  
+                                  └───────── opencpn-<plugin>.mo  
 
 Windows
 -------
