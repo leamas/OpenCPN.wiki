@@ -133,7 +133,7 @@ Example windows layout
 Tarball names
 -------------
 
-The filename need to be unique and also follow the the conventions -- some tools are parsing the version from the filename. 
+The filename need to be unique and also follow the conventions -- some tools are parsing for example  version  or plugin name from the filename. 
 
 The filename is formed like
  
