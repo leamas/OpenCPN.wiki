@@ -51,8 +51,9 @@ Linux
          │          └── LIBRARIES
          ├── share
          │    ├── opencpn
-         │    │     └── <plugin>
-         │    │           └── DATA FILES
+         │    │     └── plugins
+         │    │            └── <plugin>
+         │    │                    └── DATA FILES
          │    └── locale
          |          └── *  (en_US, sv_SE, etc.)
          |              └── LC_MESSAGES
@@ -63,17 +64,18 @@ Linux
 flatpak
 -------
 
-
     ~/.var/app/org.opencpn.OpenCPN/
          ├── lib
          │    └── opencpn
          │          └── LIBRARIES
          ├── data
          │    ├── opencpn
-         │    │     └── <plugin>
-         │    │            └── DATA FILES
+         │    │     └── plugins
+         │    │             └── <plugin>
+         │    │                     └── DATA FILES
          │    └── locale
-         |          └── *
+         |          └── *   (en_US, sv_SE, etc.)
+         |              |
          |              └── LC_MESSAGES
          |                    └── opencpn-<plugin>.mo
          └── bin
