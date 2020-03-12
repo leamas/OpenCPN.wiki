@@ -11,7 +11,6 @@ Here we have:
   - Use Cases and Workflows
      + [End user stories](End-user-stories)
      + [Plugin developer](Plugin-developer-use-case)
-  - [UI Overview](UI-overview)
   - [Functional overview](Program-design)
   - [Tarballs](Tarballs)
   - [The catalog](Catalog)
