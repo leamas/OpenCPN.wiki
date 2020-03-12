@@ -18,3 +18,5 @@ Here we have:
   - [Plugin adaptation](Plugin-adaptation)
   - [Terminology](Terminology)
   - [References and links](References)
+
++ a totally unrelated page on logging
