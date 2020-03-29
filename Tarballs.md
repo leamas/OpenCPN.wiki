@@ -108,6 +108,8 @@ Example Ubuntu layout
                             └── SymbolPatch5.xml
 
 
+The example shows the directories bin, lib and share in the top directory. Having them as 
+/usr/{bin, lib, share} or /usr/local/{bin, lib, share} is also ok.
 Example windows layout
 ----------------------
 
