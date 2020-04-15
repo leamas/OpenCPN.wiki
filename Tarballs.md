@@ -57,30 +57,31 @@ Example macos layout
 
 Example flatpak layout
 ----------------------
-oesenc_pi-flatpak-1.2.0/
-    ├── metadata.xml
-    ├── bin
-    │   ├── ip
-    │   ├── oeserverd
-    │   └── oeserverd.prog
-    ├── lib
-    │   └── opencpn
-    │       └── liboesenc_pi.so
-    ├── manifest.json
-    └── share
-        ├── locale
-        │   ├── ar_SA
-        │   │   └── LC_MESSAGES
-        │   │       └── opencpn-oesenc_pi.mo
-        │   └── ca_ES
-        │       └── LC_MESSAGES
-        │           └── opencpn-oesenc_pi.mo
-        └── opencpn
-            └── plugins
-                └── oesenc_pi
-                    └── data
-                        ├── license.txt
-                        └── SymbolPatch5.xml
+
+    oesenc_pi-flatpak-1.2.0/
+        ├── metadata.xml
+        ├── bin
+        │   ├── ip
+        │   ├── oeserver
+        │   └── oeserverd.prog
+        ├── lib
+        │   └── opencpn
+        │       └── liboesenc_pi.so
+        ├── manifest.json
+        └── share
+            ├── locale
+            │   ├── ar_SA
+            │   │   └── LC_MESSAGES
+            │   │       └── opencpn-oesenc_pi.mo
+            │   └── ca_ES
+            │       └── LC_MESSAGES
+            │           └── opencpn-oesenc_pi.mo
+            └── opencpn
+                └── plugins
+                    └── oesenc_pi
+                        └── data
+                             ├── license.txt
+                             └── SymbolPatch5.xml
 
 Example Ubuntu layout
 ---------------------
