@@ -144,6 +144,6 @@ The filename need to be unique and also follow the conventions -- some tools are
 
 The filename is formed like
  
-    <plugin name>-<version>[-release]_<target os>-<target os version>.tar.gz
+    <plugin name>-<version>[-release]_<target os>-<target os version>[-arch].tar.gz
 
-for example `oesenc_pi-1.2.0-3_ubuntu-18.04.tar.gz`. The release part is optional and can be omitted.
+for example `oesenc_pi-1.2.0-3_ubuntu-18.04-armhf.tar.gz`. The release and arch parts are optional and can be omitted.
