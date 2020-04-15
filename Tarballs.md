@@ -37,6 +37,7 @@ Example macos layout
 --------------------
 
     oesenc_pi-1.2.0-2/OpenCPN.app
+        ├── metadata.xml
         └── Contents
             ├── PlugIns
             │   ├── liboesenc_pi.dylib
@@ -57,7 +58,7 @@ Example macos layout
 Example flatpak layout
 ----------------------
 oesenc_pi-flatpak-1.2.0/
-
+    ├── metadata.xml
     ├── bin
     │   ├── ip
     │   ├── oeserverd
@@ -85,7 +86,8 @@ Example Ubuntu layout
 ---------------------
 
     oesenc_pi-1.2.0-2_ubuntu-16.04
-        │ 
+        │
+        ├── metadata.xml 
         ├── bin
         │   └── oeserverd
         ├── lib
@@ -114,24 +116,25 @@ The example shows the directories bin, lib and share in the top directory. Havin
 Example windows layout
 ----------------------
 
-    oesenc_pi-1.2.0-2_msvc-10.0.14393
-    ├── plugins
-    │   ├── oesenc_pi
-    │   │   ├── data
-    │   │   │   ├── license.txt
-    │   │   │   └── SymbolPatch5.xml
-    │   │   ├── msvcp140.dll
-    │   │   ├── oeserverd.exe
-    │   │   └── vcruntime140.dll
-    │   └── oesenc_pi.dll
-    └── share
-        └── locale
-            ├── ar_SA
-            │   └── LC_MESSAGES
-            │       └── opencpn-oesenc_pi.mo
-            └── bg_BG
-                └── LC_MESSAGES
-                    └── opencpn-oesenc_pi.mo
+  oesenc_pi-1.2.0-2_msvc-10.0.14393
+     ├── metadata.xml
+     ├── plugins
+     │   ├── oesenc_pi
+     │   │   ├── data
+     │   │   │   ├── license.txt
+     │   │   │   └── SymbolPatch5.xml
+     │   │   ├── msvcp140.dll
+     │   │   ├── oeserverd.exe
+     │   │   └── vcruntime140.dll
+     │   └── oesenc_pi.dll
+     └── share
+           └── locale
+                 ├── ar_SA
+                 │   └── LC_MESSAGES
+                 │        └── opencpn-oesenc_pi.mo
+                 └── bg_BG
+                     └── LC_MESSAGES
+                          └── opencpn-oesenc_pi.mo
 
 Tarball names
 -------------
