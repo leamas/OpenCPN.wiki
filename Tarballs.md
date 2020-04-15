@@ -117,7 +117,7 @@ The example shows the directories bin, lib and share in the top directory. Havin
 Example windows layout
 ----------------------
 
-  oesenc_pi-1.2.0-2_msvc-10.0.14393
+    oesenc_pi-1.2.0-2_msvc-10.0.14393
      ├── metadata.xml
      ├── plugins
      │   ├── oesenc_pi
