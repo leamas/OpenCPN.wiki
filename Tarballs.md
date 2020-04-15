@@ -1,9 +1,10 @@
 General
 -------
 
-The general contract is that a plugin is made up of four kinds of files:
+The general contract is that a plugin is made up of five kinds of files:
 
-  - The dynamic library(.so/.dll/.dylib), the only mandatory item.
+  - The metadata.xml file [mandatory].
+  - The dynamic library(.so/.dll/.dylib) [mandatory].
   - Optional helper binaries.
   - Data files
   - Translations
@@ -61,7 +62,6 @@ Example flatpak layout
     oesenc_pi-flatpak-1.2.0/
         ├── metadata.xml
         ├── bin
-        │   ├── ip
         │   ├── oeserver
         │   └── oeserverd.prog
         ├── lib
@@ -140,9 +140,7 @@ Example windows layout
 Tarball names
 -------------
 
-The filename need to be unique and also follow the conventions -- some tools are parsing for example  version  or plugin name from the filename. 
-
-The filename is formed like
+The filename need to be unique and are formed like
  
     <plugin name>-<version>[-release]_<target os>-<target os version>[-arch].tar.gz
 
