@@ -5,7 +5,7 @@ In order to work with the installer plugins needs to be modified. The
 changes includes some general updates & cleanup:
 
   - Updating to the latest plugin API v 1.16 (as of 5.0.0).
-  - Using the new function GetPluginDatadir instead of previous 
+  - Using the new function GetPluginDataDir instead of previous 
     GetpSharedDataLocation(). This is so that the plugin can find it's 
     own data directory even if relocated to a new location.
   - Ensure that LD_LIBRARY_PATH is not overwritten by plugin if it's already
