@@ -40,18 +40,6 @@ There are two examples on the this process
 Testing a new or modified plugin
 --------------------------------
 
-The item to test is a tarball. In order to be testable, the tarball must available
-on an url and a new catalog containing metadata for the new tarball must be
-in place.
+The item to test is a tarball.  The easiest way to test it is to use the new "Import plugin" function which allows using a plugin directly without downloading it from an url.
 
-The simplest way is to first fetch the latest version of ocpn-plugins.xml:
-
-     $ git clone https://github.com/OpenCPN/plugins
-     $ cp plugins/ocpn-plugins.xml .
-  
-Then, in the ocpn-plugins.xml copy-paste a new `<plugin version="1">`...`</plugin>`
-section using an existing one as template. Modify the different tags to match the plugin to 
-be tested and then copy it to the [user config directory](Terminology#User-config-path)
-where it will override the possible system copy.
-
-
+More complete testing requires the plugin to be available in a catalog. See the plugins project at https://github.com/opencpn/plugins
