@@ -45,6 +45,8 @@ version (normally "1").
 **target** and **target-version** defines the platform (operating system 
 and version) the plugin is built for.
 
+**target-arch** is the hardware platform, for example "x86_64" or "armhf".
+
 **api-version** defines the lowest OpenCPN plugin API version required by this 
 plugin.
 
