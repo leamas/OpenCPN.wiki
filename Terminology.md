@@ -15,7 +15,7 @@ The user-writable directory for configuration files for example ocpn-plugins.xml
 </tr>
 <tr>  
       <td> flatpak </td>
-      <td> ~/.opencpn </td>
+      <td> ~/.var/app/org.opencpn.OpenCPN/config/opencpn </td>
 <tr>
 <tr>  
       <td> Windows </td>
