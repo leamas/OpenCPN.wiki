@@ -1,7 +1,8 @@
 General
 -------
 
-The catalog is an XML file describing all plugins available to be downloaded. At the time of writing there is no formal DTD defining the format.
+The catalog is an XML file describing all plugins available to be downloaded. A formal xsl definition is available at the
+plugins project (see below).
 
 The basic structure is
 
@@ -28,7 +29,7 @@ to be maintained. To provide these tools is one of the purposes of the
 [plugins project](https://github.com/opencpn/plugins).
 
 
-Plugin tags
+Plugin 
 -----------
 
 Each `<plugin>` section defines some tags for the actual tarball:
