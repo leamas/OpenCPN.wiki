@@ -14,7 +14,6 @@ Here we have:
   - [Functional overview](Program-design)
   - [Tarballs](Tarballs)
   - [The catalog](Catalog)
-  - [The plugin catalog project](Plugins)
   - [Plugin adaptation](Plugin-adaptation)
   - [Terminology](Terminology)
 
