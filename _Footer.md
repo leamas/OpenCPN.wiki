@@ -1,1 +1,1 @@
-opencpn plugins installer [WIP]
+opencpn plugins installer
