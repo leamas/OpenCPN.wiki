@@ -48,7 +48,8 @@ version (normally "1").
 and version) the plugin is built for.
 
 **target-arch** is the hardware platform, for example "x86_64" or "armhf".
-On windows, this should always be x86_64  (see OpenCPN/OpenCPN#2027)
+On windows, this should always be x86_64, see
+https://github.com/OpenCPN/OpenCPN/issues/2027
 
 **api-version** defines the lowest OpenCPN plugin API version required by this 
 plugin.
