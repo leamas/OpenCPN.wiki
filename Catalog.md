@@ -45,8 +45,12 @@ isn't used the versions  must be sortable in a sane way.
 **release** is intended for downstream packaging, an extra digit in the
 version (normally "1").
 
-**target** and **target-version** defines the platform (operating system 
-and version) the plugin is built for.
+**target**  can be either *darwin* (for MacOS) or *msvc* (visual studio 
+windows build). For other platforms it's an _operating system-arch_ tuple 
+like ubuntu-x86_64
+
+**target-version** is the operating system version, preferably in numerical
+form like 18.04.
 
 **target-arch** is the hardware platform, for example "x86_64" or "armhf".
 On windows, this should always be x86_64, see
