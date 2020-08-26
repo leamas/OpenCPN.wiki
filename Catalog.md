@@ -37,7 +37,9 @@ Each `<plugin>` section defines some tags for the actual tarball:
 function, typically without any _pi suffix.
 
 **version** is what defines the download as an update or downgrade when 
-compared to an already installed version.
+compared to an already installed version. The preferred version format is 
+semantic versioning as of https://semver.org/. Even if semantic versioning
+isn't used the versions  must be sortable in a sane way.
 
 **release** is intended for downstream packaging, an extra digit in the
 version (normally "1").
@@ -46,6 +48,7 @@ version (normally "1").
 and version) the plugin is built for.
 
 **target-arch** is the hardware platform, for example "x86_64" or "armhf".
+On windows, this should always be x86_64  (see OpenCPN/OpenCPN#2027)
 
 **api-version** defines the lowest OpenCPN plugin API version required by this 
 plugin.
