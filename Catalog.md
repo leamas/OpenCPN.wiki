@@ -33,8 +33,8 @@ Plugin tags
 
 Each `<plugin>` section defines some tags for the actual tarball:
 
-**name** must match the name as returned by the plugin's `GetCommonName()` 
-function, typically without any _pi suffix.
+**name** must match (case sensitive) the name as returned by the plugin's `GetCommonName()` 
+function, typically without any _pi suffix and often mixed case.
 
 **version** is what defines the download as an update or downgrade when 
 compared to an already installed version. The preferred version format is 
