@@ -17,6 +17,5 @@ Here we have:
   - [The plugin catalog project](Plugins)
   - [Plugin adaptation](Plugin-adaptation)
   - [Terminology](Terminology)
-  - [References and links](References)
 
 + a totally unrelated page on logging
