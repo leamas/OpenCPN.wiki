@@ -53,8 +53,8 @@ like ubuntu-x86_64
 form like 18.04.
 
 **target-arch** is the hardware platform, for example "x86_64" or "armhf".
-On windows, this should always be x86_64, see
-https://github.com/OpenCPN/OpenCPN/issues/2027
+On windows, flatpak and darwin/macos it should always be *x86_64*. On linux, 
+the same as the -arch suffix in target (see above). See also https://github.com/OpenCPN/OpenCPN/issues/2027
 
 **api-version** defines the lowest OpenCPN plugin API version required by this 
 plugin.
