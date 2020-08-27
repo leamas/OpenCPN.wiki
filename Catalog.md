@@ -47,7 +47,7 @@ version (normally "1").
 
 **target**  can be either *darwin* (for MacOS) or *msvc* (visual studio 
 windows build). For other platforms it's an _operating system-arch_ tuple 
-like flatpak-x86_64 or ubuntu-armhf.
+like *flatpak-x86_64* or *ubuntu-armhf*.
 
 **target-version** is the operating system version, preferably in numerical
 form like 18.04.
