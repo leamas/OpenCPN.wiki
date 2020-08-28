@@ -31,10 +31,11 @@ This list is supposed to be exhaustive -- many plugins are simple enough.
 There are two examples on the this process
 
   - [oesenc_pi](https://github.com/bdbcat/oesenc_pi/). This is as complicated
-    as it gets with binary helpers, extra libs and data. The README.md contains
-    more info on the changes.
-  - [radar_pi](https://github.com/opencpn-radar-pi/radar_pi) is simpler example, but
-    still complex enough to cover most plugin cases.
+    as it gets with binary helpers, extra libs and data. 
+  - [ShipDriver_pi](https://github.com/Rasbats/shipdriver_pi.git) is simpler 
+    example, but still complex enough to cover most plugin cases. The repo
+    contains a branch called *patches* which a clean , rewritten history how
+    the adaptation is done.
 
 
 Testing a new or modified plugin
