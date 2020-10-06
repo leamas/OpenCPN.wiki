@@ -37,23 +37,25 @@ actual plugin.
 Example macos layout
 --------------------
 
-    oesenc_pi-1.2.0-2/OpenCPN.app
+    oesenc_pi-1.2.0-2
         ├── metadata.xml
-        └── Contents
-            ├── PlugIns
-            │   ├── liboesenc_pi.dylib
-            │   └── oeserverd
-            ├── Resources
-            │   ├── ar_SA.lproj
-            │   │   └── opencpn-oesenc_pi.mo
-            │   ├── bg_BG.lproj
-            │   │   └── opencpn-oesenc_pi.mo
-            └── SharedSupport
-                └── plugins
-                    └── oesenc_pi
-                        └── data
-                            ├── license.txt
-                            └── SymbolPatch5.xml
+        └──  OpenCPN.app
+              └── Contents
+                   ├── PlugIns
+                   │   ├── liboesenc_pi.dylib
+                   │   └── oeserverd
+                   ├── Resources
+                   │   ├── ar_SA.lproj
+                   │   │    └── opencpn-oesenc_pi.mo
+                   │   └── bg_BG.lproj
+                   │        └── opencpn-oesenc_pi.mo
+                   │ 
+                   └── SharedSupport
+                       └── plugins
+                           └── oesenc_pi
+                               └── data
+                                   ├── license.txt
+                                   └── SymbolPatch5.xml
         
 
 Example flatpak layout
