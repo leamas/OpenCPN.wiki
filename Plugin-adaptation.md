@@ -54,6 +54,6 @@ The preferred style for cmake files is the modern one with lower_case commands, 
       set(_msvc_flag "some value")
     endif ()
 
-This is supported by the cmake-format utility, https://github.com/cheshirekow/cmake_format. A .cmake-format options file to use is part of the  [ShipDriver_pi](https://github.com/Rasbats/shipdriver_pi.git)  plugin. 
+This is supported by the cmake-format utility, https://github.com/cheshirekow/cmake_format. A .cmake-format options file to use is part of the  [ShipDriver_pi](https://github.com/Rasbats/shipdriver_pi.git)  plugin. cmake-format has also been used with the same settings in the main opencpn project where it has been used to format several thousand of lines with good results.
 
  
