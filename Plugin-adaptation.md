@@ -51,7 +51,7 @@ Source code formatting
 The preferred style for cmake files is the modern one with lower_case commands, two spaces indentation and plain endif (), something like
 
     if (MSVC)
-        set(_msvc_flag "some value")
+      set(_msvc_flag "some value")
     endif ()
 
 This is supported by the cmake-format utility, https://github.com/cheshirekow/cmake_format. A .cmake-format options file to use is part of the  [ShipDriver_pi](https://github.com/Rasbats/shipdriver_pi.git)  plugin. 
