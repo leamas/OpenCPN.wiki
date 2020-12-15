@@ -44,3 +44,16 @@ Testing a new or modified plugin
 The item to test is a tarball.  The easiest way to test it is to use the new "Import plugin" function which allows using a plugin directly without downloading it from an url.
 
 More complete testing requires the plugin to be available in a catalog. See the plugins project at https://github.com/opencpn/plugins
+
+Source code formatting
+----------------------
+
+The preferred style for cmake files is the modern one with lower_case commands, two spaces indentation and plain endif (), something like
+
+    if (MSVC)
+        set(_msvc_flag "some value")
+    endif ()
+
+This is supported by the cmake-format utility, https://github.com/cheshirekow/cmake_format. A .cmake-format options file to use is part of the  [ShipDriver_pi](https://github.com/Rasbats/shipdriver_pi.git)  plugin. 
+
+ 
