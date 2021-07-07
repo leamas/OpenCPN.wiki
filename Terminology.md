@@ -63,5 +63,8 @@ This path is available in the plugin API as `GetPluginDataDir(const char* plugin
 ### Plugin Configuration Directory
 
 Plugins which creates data files must store these in the User Config Dir. By convention, 
-`<User Config Dir>/plugins/<plugin name>` is used, for example `~/.opencpn/plugins/radar_pi` 
+`<User Config Dir>/plugins/<plugin name>` is used, for example `~/.opencpn/plugins/radar` 
 for the radar plugin on Linux.
+
+Some plugins also uses just `<User Config Dir>/<plugin name>` like `~/.opencpn/oesenc_pi` 
+for the Linux oesenc data
