@@ -27,6 +27,7 @@ The user-writable directory for configuration files for example ocpn-plugins.xml
 </tr>
 </table>
 
+The User Config Dir path is available in the plugin API using `GetpPrivateApplicationDataLocation()`.
 
 ### System config path
 The readonly directory for configuration files for example ocpn-plugins.xml:
@@ -49,3 +50,18 @@ The readonly directory for configuration files for example ocpn-plugins.xml:
      <td> ~/Desktop/OpenCPN.app/Contents/SharedSupport </td>
   </tr>
 </table>
+
+
+### Plugin Data Directory
+
+The read-only directory used by the installer for plugin data files. This path is 
+`<User Install Path>/plugins/<plugin_name>` for example `~/.local/share/opencpn/plugins/radar_pi`
+for the radar plugin on Linux.
+
+This path is available in the plugin API as `GetPluginDataDir(const char* plugin_name)`
+
+### Plugin Configuration Directory
+
+Plugins which creates data files must store these in the User Config Dir. By convention, 
+`<User Config Dir>/plugins/<plugin name>` is used, for example `~/.opencpn/plugins/radar_pi` 
+for the radar plugin on Linux.
