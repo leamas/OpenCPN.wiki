@@ -11,6 +11,10 @@ Plugins are made up of four parts:
 The only mandatory part is the plugin dynamic library, many plugins is basically
 just this file + some translations.
 
+All paths described here should be treated as read-only, even on platforms which 
+does not enforce this. In particular, any file created by a plugin inside these 
+directories might be removed or modified when a plugin is updated.
+
 MacOS
 ------
 
